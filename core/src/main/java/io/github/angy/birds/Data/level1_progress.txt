@@ -1,2 +1,2 @@
-Score:500
+Score:2500
 Completed:true

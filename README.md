@@ -1,6 +1,6 @@
 
 # Angry Birds Game Documentation
-Created by [Sakshat](https://sak-drago.github.io) & [Sarthak]()
+Created by  [Aruhi]()
 
 ## Introduction
 This project is a recreation of the popular Angry Birds game using Java, libGDX, and Box2D with a twist. The game implements physics-based gameplay, multiple levels, and features such as serialization and JUnit testing.
